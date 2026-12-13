@@ -1,0 +1,21 @@
+# Binaries & test artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+dist/
+
+# Go workspace & env
+go.work
+go.work.sum
+.env
+.env.*
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
